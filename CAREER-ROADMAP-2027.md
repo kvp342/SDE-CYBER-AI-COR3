@@ -1,8 +1,10 @@
 # Career roadmap: 21 Dec 2026 to 31 Jul 2027
 
-Written 20 Dec 2026. This replaces the earlier plans in this repo (weekly-schedule, final-plan, one-page-overview) and the ones in the trackers and chats. Those files stay here for reference; follow this one.
+Updated 20 Dec 2026. This replaces the earlier plans in this repo (weekly-schedule, final-plan, one-page-overview) and the ones in the trackers and chats. Those files stay here for reference; follow this one.
 
-**The plan in one line:** about 4.5 hours a day until 7 Jan (DSA, research papers, CTF prep), then about 2 hours of DSA on weekdays plus Saturday cyber during term, core Striver A2Z done by 11 Jul, AI after that.
+**Goal:** a summer internship after semester 6 (SDE intern or security intern), then campus placements in 4th year.
+**Priority order:** DSA first, cybersecurity second, AI third (after core DSA).
+**Hours:** about 4.5 a day until 7 Jan, then about 2 a day during term.
 
 ## Why the earlier plans didn't stick
 
@@ -19,28 +21,14 @@ Written 20 Dec 2026. This replaces the earlier plans in this repo (weekly-schedu
 4. **Never double up.** A short week sets next week's target to what you did plus 2. The end date slides; the daily hours don't grow.
 5. **Stuck rule:** 25 min on an Easy, 40 on a Medium, then read the solution, close it, rewrite it, and log it as "needed solution".
 
-## Phase 1: 21 Dec to 7 Jan (about 4.5 h a day)
+## Phase 1: 21 Dec to 10 Jan (about 4.5 h a day)
 
 | Block | Daily time | What |
 |---|---|---|
-| DSA | 1.5 h | Striver A2Z in order, starting at Step 1 |
+| DSA | 1.5 h (calendar: 5 to 6:30 PM) | Striver A2Z in order, starting at Step 1 |
 | Research papers | 1.5 h | 1 paper a day from your shortlist (2 on a good day), notes in a fixed format |
-| Cyber / CTF prep | 1 to 1.5 h until 28 Dec | Day-by-day list below; after the CTF, Saturday 2 h only |
-
-### CTF prep for the college CTF on Tue 29 Dec
-
-| Day | Focus | Do |
-|---|---|---|
-| Mon 21 Dec | Setup | Check your Kali VM, Burp Suite and CyberChef work; make a picoCTF account; solve 2 General Skills challenges |
-| Tue 22 Dec | Encoding and crypto | base64, hex, ROT, XOR in CyberChef; Caesar and Vigenere; 3 picoCTF crypto challenges |
-| Wed 23 Dec | Web 1 | Page source, cookies, robots.txt, Burp intercept and repeater; 3 web challenges |
-| Thu 24 Dec | Web 2 | SQL injection login bypass, basic command injection; PortSwigger SQLi Apprentice labs |
-| Fri 25 Dec | Forensics | file, strings, exiftool, binwalk, steghide; 3 forensics challenges |
-| Sat 26 Dec | Network and Linux (2 h) | Wireshark: follow TCP stream, export objects; Linux find, grep, permissions |
-| Sun 27 Dec | Timed practice (2 h) | 6 challenges across categories; put every command that worked into one cheat sheet |
-| Mon 28 Dec | Light | Read the cheat sheet, check tools, sleep early. No new topics |
-| Tue 29 Dec | **CTF day** | No DSA or paper target today |
-| Wed 30 Dec | Write-ups (1 h) | Write up 2 or 3 solved challenges for your resume |
+| Cyber / CTF prep | 1 to 1.5 h until 28 Dec | Follow CTF-PREP-29-DEC.md in this repo; after the CTF, Saturday 2 h only |
+| Resume | 1 h on Sun 3 Jan and Sun 10 Jan | Resume v1 done by 10 Jan (see the internship track) |
 
 ### Research papers (your share of about 12)
 
@@ -56,14 +44,14 @@ Written 20 Dec 2026. This replaces the earlier plans in this repo (weekly-schedu
 | 28 Dec to 3 Jan (CTF week) | Step 1 Basics | 22 |
 | 4 to 10 Jan | Finish Step 1, Step 2 Sorting | 38 |
 
-## Phase 2: 11 Jan to 11 Jul (college term, about 14 h a week)
+## Phase 2: 11 Jan to 30 Apr (semester 6 plus internship applications, about 15 h a week)
 
 | Day | Block | Time |
 |---|---|---|
 | Mon to Fri | DSA: next A2Z problems in order | 2 h |
-| Mon, Wed, Fri from 1 Feb | Core CS: OS, DBMS, networks, OOP, one subject at a time | 30 min |
+| Mon, Wed, Fri from 1 Feb | Core CS for intern interviews: OOP, DBMS and SQL, OS, networks | 30 min |
 | Saturday | Cyber lab 2 h + DSA 1 h | 3 h |
-| Sunday | Weekly review 30 min; LeetCode weekly contest from 7 Feb | 0.5 to 2 h |
+| Sunday | Applications 1 h (from 17 Jan) + weekly review 30 min; LeetCode weekly contest from 7 Feb | 1.5 to 3 h |
 
 ### DSA targets (core A2Z: Easy and Medium only)
 
@@ -76,14 +64,9 @@ Written 20 Dec 2026. This replaces the earlier plans in this repo (weekly-schedu
 | 1 to 14 Mar | Step 7 Recursion | 153 |
 | 15 to 21 Mar | Step 8 Bit manipulation | 167 |
 | 22 Mar to 7 Apr | College exams: redos only, 20 min a day | 167 |
-| 8 to 25 Apr | Step 9 Stack and queue | 190 |
-| 26 Apr to 9 May | Steps 10 Sliding window, 11 Heaps | 215 |
-| 10 to 23 May | Step 12 Greedy, start Step 13 Binary trees | 240 |
-| 24 May to 6 Jun | Steps 13 Binary trees, 14 BST | 280 |
-| 7 to 20 Jun | Step 15 Graphs | 315 |
-| 21 Jun to 11 Jul | Step 16 DP (core A2Z done) | 350 |
+| 8 to 30 Apr | Step 9 Stack and queue | 195 |
 
-The exam window (22 Mar to 7 Apr) comes from the older plan in this repo, not a college notice. Move that row when the real dates are out.
+Arrays, hashing, strings, binary search and linked lists come first on purpose: they are the bulk of intern online assessments. The exam window (22 Mar to 7 Apr) comes from the older plan in this repo, not a college notice. Move that row when the real dates are out.
 
 ### Cyber: Saturday 2 h
 
@@ -93,12 +76,45 @@ The exam window (22 Mar to 7 Apr) comes from the older plan in this repo, not a 
 | Feb | SQL injection, then cross-site scripting | Solve the PortSwigger Apprentice labs for both |
 | Mar | Access control and authentication, OWASP Top 10 review | Explain each Top 10 item with one example |
 | Apr | Cryptography basics, packet analysis | Decode common encodings; follow a stream in Wireshark |
-| May to Jul | One CTF challenge or TryHackMe room a week, with a write-up | 8 write-ups for your resume and interviews |
 
-## Phase 3: 12 to 31 Jul
+## Internship track (summer 2027)
 
-- Hard problems in arrays, graphs and DP; timed OA sets (generated/oa-simulation-packs.pdf); weekly contests.
-- **AI starts here:** Python for data (NumPy, pandas), then machine learning basics, then the AI-security project in generated/ai-security-starter.
+**Where things stand:** large companies opened summer 2027 intern roles for 2028 graduates around August 2026 (for example Salesforce in India, posted 20 Aug 2026), so most of that window has passed. What is left for January to April is mainly startups, mid-size product companies, security firms and any big-company listings still open. Check each listing's status before relying on it.
+
+**Before anything else (first week of January):** ask your placement cell whether a summer-break internship needs a NOC. You said in October that the college doesn't give NOCs for internships, and this decides whether you apply off campus at all.
+
+**Roles to target**
+
+| Role | What they test | Your evidence |
+|---|---|---|
+| SDE intern (backend) | DSA online assessment (arrays, strings, hashing), OOP, DBMS basics | Problems logged, projects you already have |
+| Security intern (AppSec, SOC, cloud security) | Web vulnerabilities, networking, Linux, sometimes basic coding | CTF write-ups, PortSwigger labs, the cloud security capstone |
+
+**Resume v1 by Sun 10 Jan:** one page; education, 2 to 3 projects you already have (no new ones), CTF participation and write-ups, skills you can defend in an interview. Add the problem count once it passes 100.
+
+**Where to apply:** company career pages, LinkedIn, Internshala, Wellfound, and your college placement cell.
+
+| Weeks | Internship checkpoint (Sunday review) |
+|---|---|
+| 4 to 10 Jan | NOC question answered; resume v1 done |
+| 11 Jan to 14 Feb | 5 applications a week (SDE and security mixed); log each in one sheet |
+| 15 Feb to 21 Mar | 5 a week; before each online assessment, 2 timed problems the evening before |
+| 22 Mar to 7 Apr | Exams: applications paused |
+| 8 to 30 Apr | Follow up on open applications; keep 3 a week going |
+| May to Jul | If you have an offer: DSA drops to 1 h a day during the internship. If not: Phase 3 runs at full pace |
+
+## Phase 3: May to Jul (DSA finish, then AI)
+
+| Weeks | Focus | Logged by end |
+|---|---|---|
+| 1 to 16 May | Steps 10 Sliding window, 11 Heaps | 220 |
+| 17 to 30 May | Step 12 Greedy, start Step 13 Binary trees | 245 |
+| 31 May to 13 Jun | Steps 13 Binary trees, 14 BST | 285 |
+| 14 to 27 Jun | Step 15 Graphs | 320 |
+| 28 Jun to 18 Jul | Step 16 DP (core A2Z done) | 350 |
+| 19 to 31 Jul | AI starts: Python for data (NumPy, pandas), then machine learning basics; the AI-security project in generated/ai-security-starter comes after that | |
+
+Cyber in this phase: one CTF challenge or TryHackMe room a week, with a write-up. If you are interning, these dates slide by the number of weeks you intern.
 
 ## Parked until core A2Z is done
 
@@ -107,14 +123,19 @@ The exam window (22 Mar to 7 Apr) comes from the older plan in this repo, not a 
 
 ## Checkpoints
 
-**Every Sunday at 7 PM (30 min):** count the week's rows in the revision tracker against the target, do the redos it marks as due, and set next week's number (the target if you hit 80% or more, otherwise what you did plus 2). Write one line on what got in the way. No new plans.
+**Every Sunday at 7 PM (30 min):** count the week's rows in the revision tracker against the target, count applications sent, do the redos the tracker marks as due, and set next week's number (the target if you hit 80% or more, otherwise what you did plus 2). Write one line on what got in the way. No new plans.
 
 **Readiness checks (every 3 to 4 months):**
 
-| Date | DSA test | Cyber | Pass |
-|---|---|---|---|
-| 10 Jan | 3 Easy from Steps 1 to 2, 60 min, no hints | CTF write-ups done | 2 of 3 problems, 38+ logged |
-| 14 Mar | 1 Easy + 2 Medium from Steps 3 to 7, 90 min | SQLi and XSS Apprentice labs done | 2 of 3, 150+ logged |
-| 13 Jun | Timed OA set, 3 Medium, 90 min | 4+ CTF write-ups | 2 of 3, 300+ logged |
+| Date | DSA test | Cyber | Internship | Pass |
+|---|---|---|---|---|
+| 10 Jan | 3 Easy from Steps 1 to 2, 60 min, no hints | CTF write-ups done | Resume v1, NOC answer | 2 of 3 problems, 38+ logged |
+| 14 Mar | 1 Easy + 2 Medium from Steps 3 to 7, 90 min | SQLi and XSS Apprentice labs done | 30+ applications sent | 2 of 3, 150+ logged |
+| 13 Jun | Timed OA set, 3 Medium, 90 min | 4+ CTF write-ups | Offer, or a list of what the rejections tested | 2 of 3, 280+ logged |
 
 If a check fails, the next phase's weekly DSA target drops by a third. Nothing new gets added.
+
+## Sources
+
+- [Salesforce Summer 2027 SWE internship, India (posted 20 Aug 2026)](https://www.sightsinplus.com/news/internship/salesforce-summer-2027-software-engineer-internship-applications-open-in-india/)
+- [Summer internships 2027 India: programmes and dates (as of 19 Dec 2026)](https://www.masaischool.com/resources/summer-internships-2027-india-programs-and-dates)
